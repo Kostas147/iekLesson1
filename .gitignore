@@ -1,0 +1,6 @@
+//ola ta exe arexeia
+*.exe
+
+
+//o fakelos build
+build/
